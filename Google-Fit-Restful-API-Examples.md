@@ -1,4 +1,6 @@
-##Aggregate Step Data starting from 1/1/2016 to 2/1/2016
+##Aggregate Step Data starting from 1/1/2016 to 2/1/2016. Data aggregate by week.
+
+Not sure what Period.Type does.
 
 {
   "startTimeMillis":1451624400000,
@@ -7,7 +9,7 @@
     "dataTypeName": "com.google.step_count.delta"
   }],
   "bucketByTime": { 
-    "durationMillis": 86400000,
+    "durationMillis": 604800000,
     "period": {
       "type":"week"
     } 
