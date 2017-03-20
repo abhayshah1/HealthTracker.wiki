@@ -1,4 +1,9 @@
-##Aggregate Step Data starting from 1/1/2016 to 2/1/2016. Data aggregate by week.
+# List of DataSource by DataType
+
+
+# Aggregate Step Data 
+
+Starting from 1/1/2016 to 2/1/2016. Data aggregate by week.
 
 Not sure what Period.Type does.
 
