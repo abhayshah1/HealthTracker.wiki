@@ -14,7 +14,7 @@ Not sure what Period.Type does.
     "dataTypeName": "com.google.step_count.delta"
   }],
   "bucketByTime": { 
-    "durationMillis": 604800000,
+    "durationMillis": 604800000, /* Each bucket will be of this duration */
     "period": {
       "type":"week"
     } 
