@@ -12,3 +12,7 @@ Every data point in Google Fit has an associated data source. Data sources conta
 # DataTypes -
 
 https://developers.google.com/fit/rest/v1/data-types
+
+# Authorization -
+To get authorization using OAuth below are the scope URLs
+https://developers.google.com/fit/rest/v1/authorization
