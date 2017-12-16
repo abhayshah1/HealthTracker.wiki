@@ -1,3 +1,7 @@
+# List DataSources
+
+https://www.googleapis.com/fitness/v1/users/me/dataSources
+
 # List of DataSource by DataType
 
 
