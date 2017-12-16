@@ -10,7 +10,9 @@ https://developers.google.com/fit/rest/v1/sessions
 Every data point in Google Fit has an associated data source. Data sources contain information to identify the app or the device that collects or transforms the data. Each data source produces a unique stream of data, with a unique identifier.
 
 # DataSet -
-List of data points from a specific datasource
+Set of data points
+## DataSource.DataSet - Data Points from a DataSource
+## Users.DataSet - Aggregate Data Points for logged in User
 
 # DataTypes -
 
